@@ -1,12 +1,8 @@
 <img src="assets/hero.svg" width="100%" alt="Utkarsh Rampal. A ghost in headphones and star sunglasses dances under a disco ball.">
 
-Electrical engineering student by schedule, startup founder by poor impulse control. I make Mac apps with too much personality, and I'm building **Voxis**, an AI CFO for small businesses.
+Electrical engineering student by schedule, startup founder by poor impulse control. I make Mac apps with too much personality, and I'm building **Voxis**, an AI CFO for small businesses. Soon I'll be streaming a world run by neural networks on Twitch.
 
 [Portfolio](https://my-portfolio-blond-alpha-79.vercel.app) · [LinkedIn](https://www.linkedin.com/in/utkarsh-rampal-897a991a6/)
-
-<img src="assets/infall.webp" width="100%" alt="Infall: a glowing black hole with planets around it, each labelled with a cache and its size">
-
-**Infall** cleans up your Mac. Your caches orbit a black hole, and you drop them in. Changed your mind? Pull them back out. *Coming soon.*
 
 <table>
 <tr>
@@ -29,17 +25,28 @@ Electrical engineering student by schedule, startup founder by poor impulse cont
 <br><b>Uncrick</b> guides neck, shoulder and back stretches through your camera. The video never leaves your device. <i>Coming soon.</i>
 </td>
 </tr>
+</table>
+
+<img src="assets/started-with-two.webp" width="100%" alt="Started With Two: a pixel-style island with villages, and a panel showing one villager's neural network deciding what to do">
+
+**Started With Two** is a world that begins with two people and no script. Everyone has their own small neural network, so they learn, fall out, invent things and go to war by themselves. *Live on Twitch soon.*
+
+<table>
 <tr>
-<td valign="top">
-<img src="assets/sold-and-bowled.webp" width="100%" alt="Sold and Bowled: broken stumps under stadium lights">
+<td width="50%" valign="top">
+<img src="assets/sold-and-bowled.webp" width="100%" alt="Sold and Bowled: a live scoreboard and field beside a card asking how to bowl the next over">
 <br><b>Sold &amp; Bowled</b> is a cricket game with no batting or bowling buttons. Win the auction, then make the right calls. <i>Coming soon.</i>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <img src="assets/medicine.webp" width="100%" alt="Medicine: a dose alarm and a finished dose, with sample medicines">
 <br><b>Medicine</b> is an Android dose alarm with big text and one big button. <i>Coming soon.</i>
 </td>
 </tr>
 </table>
+
+<img src="assets/infall.webp" width="100%" alt="Infall: a glowing black hole with planets around it, each labelled with a cache and its size">
+
+**Infall** cleans up your Mac. Your caches orbit a black hole, and you drop them in. Changed your mind? Pull them back out. *Coming soon.*
 
 <img src="assets/suit-up.webp" width="100%" alt="Suit Up's wallpaper: a lit hangar in a cliff above the clouds">
 
